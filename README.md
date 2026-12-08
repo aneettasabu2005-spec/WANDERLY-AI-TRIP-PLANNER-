@@ -56,7 +56,6 @@ npm run dev
 ```
 
 - App: <http://localhost:5173>
-- API: <http://localhost:5000>
 - Health check: <http://localhost:5000/api/health>
 
 ### Demo account
