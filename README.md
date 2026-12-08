@@ -61,11 +61,13 @@ npm run dev
 
 ### Demo account
 
-A demo account is seeded automatically on first run, with two example trips:
 
-| Email | Password |
-| --- | --- |
-| `demo@wanderly.ai` | `demo1234` |
+
+A demo account is seeded automatically when running the project locally for the first time.
+You can also use the "Use the demo account" button
+on the sign-in page to explore the application.
+
+Note: Demo credentials are intended for local testing only.
 
 The sign-in page also has a **Use the demo account** button that fills these credentials.
 
